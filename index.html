@@ -5,12 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>SM Optic Labs| Hologram Master</title>
+    <title>SM Optic Labs | Hologram Master</title>
+    <meta name="description" content="SM Optic Labs, Moti Nagar, New Delhi: 2D/3D, dotmatrix and high-security hologram masters.">
+    <link rel="icon" href="images/logo.jpeg">
 
     <link rel="stylesheet" href="style.css">
 
 
     <link href="font.css" rel="stylesheet">
+
+</head>
 
 <body>
 
@@ -36,8 +40,6 @@
 
                 <div class="header-info">
 
-                    <span class="info-icon">📅</span>
-
                     <div>
                         <small>DATE & TIME</small>
 
@@ -50,28 +52,24 @@
 
 
                 <div class="header-info">
-                    <span class="info-icon">📞</span>
-
                     <div>
                         <small>CALL US</small>
-                        <strong>+91 95606 21357</strong>
+                        <strong><a href="tel:+919560621357">+91 95606 21357</a></strong>
                     </div>
                 </div>
 
 
                 <div class="header-info">
-                    <span class="info-icon">✉</span>
-
                     <div>
                         <small>EMAIL</small>
-                        <strong>smopticlabs@gmail.com</strong>
+                        <strong><a href="mailto:smopticlabs@gmail.com">smopticlabs@gmail.com</a></strong>
                     </div>
                 </div>
 
             </div>
 
 
-            <button class="menu-toggle" id="menuToggle">
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
                 ☰
             </button>
 
@@ -106,10 +104,10 @@
             <div class="hero-slide active" style="background-image:url('images/dot-4.jpeg')">
             </div>
 
-            <div class="hero-slide" style="background-image:url('images/2d-3.jpeg')">
+            <div class="hero-slide" data-bg="images/2d-3.jpeg">
             </div>
 
-            <div class="hero-slide" style="background-image:url('images/dot-6.jpeg')">
+            <div class="hero-slide" data-bg="images/dot-6.jpeg">
             </div>
 
         </div>
@@ -131,8 +129,7 @@
 
             <p>
                 Precision hologram master solutions for
-                security, authentication and premium variety of
-                hologram master.
+                security, authentication and branding.
             </p>
 
             <div class="hero-buttons">
@@ -152,11 +149,11 @@
 
         <div class="slider-dots">
 
-            <button class="dot active" onclick="showSlide(0)"></button>
+            <button type="button" aria-label="Show slide" class="dot active"></button>
 
-            <button class="dot" onclick="showSlide(1)"></button>
+            <button type="button" aria-label="Show slide" class="dot"></button>
 
-            <button class="dot" onclick="showSlide(2)"></button>
+            <button type="button" aria-label="Show slide" class="dot"></button>
 
         </div>
 
@@ -198,7 +195,7 @@
 
                     <div class="product-image">
                         <a href="products.html?product=2d3d" class="read-more">
-                            <img src="images/2d-1.jpeg" alt="2D 3D Hologram Master">
+                            <img loading="lazy" decoding="async" src="images/2d-1.jpeg" alt="2D 3D Hologram Master">
 
                             <div class="product-number">
                                 01
@@ -214,19 +211,11 @@
                             TYPE 01
                         </span>
 
-                        <a href="products.html?product=2d3d" class="read-more">
-                            <h3>
-                                2D / 3D Hologram Master
-                            </h3>
-                        </a>
+                        <h3><a href="products.html?product=2d3d">2D / 3D Hologram Master</a></h3>
 
-                        <a href="products.html?product=2d3d" class="read-more">
-                            <p>
-                                High-quality 2D and 3D hologram master
-                                solutions with good effects for 3D Holograms that are very useful
-                                in fight against any type security issues.
+                        <p>
+                                2D and 3D hologram masters with strong depth effects, made to help protect products against counterfeiting.
                             </p>
-                        </a>
 
                         <a href="products.html?product=2d3d" class="read-more">
 
@@ -248,7 +237,7 @@
 
                         <a href="products.html?product=dotmatrix" class="read-more">
 
-                            <img src="images/dot5.jpeg" alt="Standard Dotmatrix Hologram Master">
+                            <img loading="lazy" decoding="async" src="images/dot5.jpeg" alt="Standard Dotmatrix Hologram Master">
 
                             <div class="product-number">
                                 02
@@ -264,20 +253,12 @@
                             TYPE 02
                         </span>
 
-                        <a href="products.html?product=dotmatrix" class="read-more">
-                            <h3>
-                                Standard Dotmatrix
-                                Hologram Master
-                            </h3>
-                        </a>
+                        <h3><a href="products.html?product=dotmatrix">Standard Dotmatrix
+                                Hologram Master</a></h3>
 
-                        <a href="products.html?product=dotmatrix" class="read-more">
-                            <p>
-                                Precision dotmatrix masters suitable
-                                for high-resolution hologram production
-                                with many more security effects and good shining
+                        <p>
+                                High-resolution dotmatrix masters with bright diffraction and a wide range of security effects.
                             </p>
-                        </a>
 
                         <a href="products.html?product=dotmatrix" class="read-more">
 
@@ -299,7 +280,7 @@
 
                         <a href="products.html?product=security" class="read-more">
 
-                            <img src="images/hi-4.jpeg" alt="High Security Hologram Master">
+                            <img loading="lazy" decoding="async" src="images/hi-4.jpeg" alt="High Security Hologram Master">
 
                             <div class="product-number">
                                 03
@@ -317,23 +298,12 @@
                             TYPE 03
                         </span>
 
-                        <a href="products.html?product=security" class="read-more">
-                            <h3>
-                                High Security
-                                Hologram Master
-                            </h3>
-                        </a>
+                        <h3><a href="products.html?product=security">High Security
+                                Hologram Master</a></h3>
 
-                        <a href="products.html?product=security" class="read-more">
-                            <p>
-                                Mastering advanced security holograms is the ultimate defense against counterfeiting,
-                                designed to safeguard brand identity and authentic products. Produced using
-                                high-precision
-                                laser origination, these masters incorporate complex, next-generation optical features
-                                that
-                                are virtually impossible to replicate or forge.
+                        <p>
+                                Laser-originated masters with layered optical features that are very difficult to copy, for brand protection and authentication.
                             </p>
-                        </a>
 
                         <a href="products.html?product=security" class="read-more">
 
@@ -382,8 +352,7 @@
 
                     <p>
                         Our expertise covers 2D/3D hologram masters, standard dotmatrix hologram masters and
-                        high-security hologram masters.
-
+                        high-security hologram masters.</p>
 
                     <div class="feature-list">
 
@@ -477,7 +446,7 @@
             <div>
 
                 <div class="footer-logo">
-                    <img src="images/logo.jpeg" alt="SM Optic">
+                    <img loading="lazy" decoding="async" src="images/logo.jpeg" alt="SM Optic">
                     <h3>SM OPTIC LABS</h3>
                 </div>
 
@@ -505,9 +474,9 @@
 
                 <h4>CONTACT</h4>
 
-                <p>📞 +91 95606 21357</p>
-                <p>✉ smopticlabs@gmail.com</p>
-                <p>📍 Sudarshan Park Moti Nagar New Delhi - 110015, India</p>
+                <p><a href="tel:+919560621357">+91 95606 21357</a></p>
+                <p><a href="mailto:smopticlabs@gmail.com">smopticlabs@gmail.com</a></p>
+                <p>Sudarshan Park Moti Nagar New Delhi - 110015, India</p>
 
             </div>
 
